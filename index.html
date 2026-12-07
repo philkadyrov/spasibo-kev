@@ -254,9 +254,29 @@
                             <span class="text-xs font-semibold px-3 py-1 rounded-full bg-amberLight text-amberWarm border border-amber-200">Комиссия 2–5 $</span>
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-ink mb-2">Европа, США и мир</h3>
-                        <p class="text-sm text-slateSoft leading-relaxed mb-6">
-                            Международный перевод по номеру карты <strong>Visa / Mastercard</strong> координатора сбора (ученика в Самарканде) через сервисы Paysend или Profee.
+                        <p class="text-sm text-slateSoft leading-relaxed mb-5">
+                            Международный перевод по номеру карты координатора сбора через сервисы <strong>Paysend</strong> или <strong>Profee</strong>.
                         </p>
+                        <div class="bg-cream rounded-2xl p-4 border border-stone-200/80 mb-5">
+                            <div class="grid grid-cols-2 gap-1 p-1 bg-white rounded-xl border border-stone-200/80 mb-3.5">
+                                <button type="button" id="tab-visa" onclick="switchIntlCard('visa')" class="py-1.5 px-2 rounded-lg text-xs font-semibold bg-amberLight text-amberWarm transition-all">
+                                    Visa (TBC Bank)
+                                </button>
+                                <button type="button" id="tab-mastercard" onclick="switchIntlCard('mastercard')" class="py-1.5 px-2 rounded-lg text-xs font-medium text-slateSoft hover:text-ink transition-all">
+                                    Mastercard (Капитал)
+                                </button>
+                            </div>
+                            <div class="flex items-center justify-between text-xs mb-2 gap-2">
+                                <span id="intl-bank-label" class="text-slateSoft truncate">Visa · TBC Bank (Узбекистан)</span>
+                                <span class="font-semibold text-ink uppercase shrink-0">ZARIF RASULOV</span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2">
+                                <span id="intl-card-number" class="font-mono text-xs sm:text-sm font-bold text-ink tracking-wide whitespace-nowrap">4466 1369 5016 8162</span>
+                                <button type="button" id="intl-copy-btn" onclick="copyText('4466136950168162', 'Номер карты скопирован!')" class="w-8 h-8 rounded-xl bg-white border border-stone-200 text-amberWarm hover:bg-amberLight/60 hover:border-amber-300 flex items-center justify-center shrink-0 transition-colors active:scale-95" title="Скопировать номер карты">
+                                    <i class="ph ph-copy text-base"></i>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                     <div class="pt-4 flex flex-col justify-end">
                         <div class="grid grid-cols-2 gap-2">
@@ -538,6 +558,32 @@
 
     <!-- Interactive Client Scripts -->
     <script>
+        // International card tabs switcher
+        function switchIntlCard(type) {
+            const tabVisa = document.getElementById('tab-visa');
+            const tabMc = document.getElementById('tab-mastercard');
+            const bankLabel = document.getElementById('intl-bank-label');
+            const cardNumber = document.getElementById('intl-card-number');
+            const copyBtn = document.getElementById('intl-copy-btn');
+
+            const activeClass = 'py-1.5 px-2 rounded-lg text-xs font-semibold bg-amberLight text-amberWarm transition-all';
+            const inactiveClass = 'py-1.5 px-2 rounded-lg text-xs font-medium text-slateSoft hover:text-ink transition-all';
+
+            if (type === 'visa') {
+                tabVisa.className = activeClass;
+                tabMc.className = inactiveClass;
+                bankLabel.textContent = 'Visa · TBC Bank (Узбекистан)';
+                cardNumber.textContent = '4466 1369 5016 8162';
+                copyBtn.setAttribute('onclick', "copyText('4466136950168162', 'Номер карты скопирован!')");
+            } else {
+                tabMc.className = activeClass;
+                tabVisa.className = inactiveClass;
+                bankLabel.textContent = 'Mastercard · Kapitalbank (Узбекистан)';
+                cardNumber.textContent = '5614 6822 1125 4273';
+                copyBtn.setAttribute('onclick', "copyText('5614682211254273', 'Номер карты скопирован!')");
+            }
+        }
+
         // Copy to clipboard helper
         function copyText(text, message) {
             navigator.clipboard.writeText(text).then(() => {
