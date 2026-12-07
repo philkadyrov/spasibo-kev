@@ -51,6 +51,35 @@
             }
         }
     </script>
+    <style>
+        .btn-shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+            transition: left 0.55s ease;
+            pointer-events: none;
+        }
+        .btn-shimmer:hover::after {
+            left: 140%;
+        }
+        .btn-spring {
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .btn-spring:hover {
+            transform: translateY(-3px) scale(1.03);
+        }
+        .btn-spring:active {
+            transform: scale(0.96);
+        }
+    </style>
 </head>
 <body class="bg-cream text-ink font-sans antialiased selection:bg-amberLight selection:text-amberWarm">
 
@@ -202,7 +231,7 @@
                         </p>
                     </div>
                     <div class="pt-4 flex flex-col justify-end">
-                        <a href="https://pay.cloudtips.ru/p/1e2091ea" target="_blank" rel="noopener noreferrer" class="w-full h-12 bg-white border border-stone-200 rounded-2xl shadow-sm flex items-center justify-center px-4 overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-amber-300 hover:bg-stone-50/60 active:scale-95">
+                        <a href="https://pay.cloudtips.ru/p/1e2091ea" target="_blank" rel="noopener noreferrer" class="btn-shimmer w-full h-12 bg-white border border-stone-200 rounded-2xl shadow-sm flex items-center justify-center px-4 transition-all duration-200 hover:border-amber-300 hover:shadow-md active:scale-95">
                             <img src="cloudtips_logo.png" alt="CloudTips" class="h-8 max-h-[80%] w-auto max-w-full object-contain">
                         </a>
                         <p class="text-[11px] text-center text-slateSoft mt-2.5 min-h-[32px] flex items-center justify-center">Безопасная оплата картой РФ или через СБП</p>
@@ -223,10 +252,10 @@
                     </div>
                     <div class="pt-4 flex flex-col justify-end">
                         <div class="grid grid-cols-2 gap-2">
-                            <a href="https://payme.uz/fallback/merchant/5614682211254273" target="_blank" rel="noopener noreferrer" class="h-12 bg-white border border-stone-200 rounded-2xl shadow-sm flex items-center justify-center px-3 overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-amber-300 hover:bg-stone-50/60 active:scale-95">
+                            <a href="https://payme.uz/fallback/merchant/5614682211254273" target="_blank" rel="noopener noreferrer" class="btn-spring h-12 bg-white border border-stone-200 rounded-2xl shadow-sm flex items-center justify-center px-3 overflow-hidden hover:shadow-md hover:border-amber-300">
                                 <img src="payme_logo.png" alt="Payme" class="h-7 max-h-[75%] w-auto max-w-full object-contain">
                             </a>
-                            <a href="https://click.uz/p2p/5614682211254273" target="_blank" rel="noopener noreferrer" class="h-12 bg-[#181926] text-white rounded-2xl shadow-sm flex items-center justify-center px-4 overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:brightness-110 active:scale-95">
+                            <a href="https://click.uz/p2p/5614682211254273" target="_blank" rel="noopener noreferrer" class="h-12 bg-[#181926] text-white rounded-2xl shadow-sm flex items-center justify-center px-4 overflow-hidden transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,115,255,0.45)] hover:ring-2 hover:ring-blue-400/50 active:scale-95">
                                 <img src="click_logo.png" alt="Click" class="h-7 max-h-[75%] w-auto max-w-full object-contain">
                             </a>
                         </div>
@@ -248,10 +277,10 @@
                     </div>
                     <div class="pt-4 flex flex-col justify-end">
                         <div class="grid grid-cols-2 gap-2">
-                            <a href="https://paysend.com/" target="_blank" rel="noopener noreferrer" class="h-12 bg-[#7633ff] text-white rounded-2xl shadow-sm flex items-center justify-center px-4 overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:brightness-110 active:scale-95">
-                                <img src="paysend_logo.png" alt="Paysend" class="h-7 max-h-[75%] w-auto max-w-full object-contain">
+                            <a href="https://paysend.com/" target="_blank" rel="noopener noreferrer" class="group h-12 bg-[#7633ff] text-white rounded-2xl shadow-sm flex items-center justify-center px-4 overflow-hidden transition-all duration-200 hover:shadow-md active:scale-95">
+                                <img src="paysend_logo.png" alt="Paysend" class="h-7 max-h-[75%] w-auto max-w-full object-contain transition-transform duration-300 group-hover:scale-110">
                             </a>
-                            <a href="https://www.profee.com/" target="_blank" rel="noopener noreferrer" class="h-12 bg-[#1b1147] text-white rounded-2xl shadow-sm flex items-center justify-center px-4 overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:brightness-110 active:scale-95">
+                            <a href="https://www.profee.com/" target="_blank" rel="noopener noreferrer" class="btn-shimmer h-12 bg-[#1b1147] text-white rounded-2xl shadow-sm flex items-center justify-center px-4 transition-all duration-200 hover:scale-[1.03] hover:shadow-lg active:scale-95">
                                 <img src="profee_logo.png" alt="Profee" class="h-8 max-h-[80%] w-auto max-w-full object-contain">
                             </a>
                         </div>
