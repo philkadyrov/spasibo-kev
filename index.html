@@ -51,6 +51,18 @@
             }
         }
     </script>
+    <style>
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            14% { transform: scale(1.25); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.2); }
+            70% { transform: scale(1); }
+        }
+        .animate-heartbeat {
+            animation: heartbeat 1.6s ease-in-out infinite;
+        }
+    </style>
 </head>
 <body class="bg-cream text-ink font-sans antialiased selection:bg-amberLight selection:text-amberWarm">
 
@@ -92,7 +104,7 @@
                     </h1>
 
                     <p class="text-base sm:text-lg text-slateSoft leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
-                        Тёплая благодарность за школьные годы, уроки русского языка и литературы, доброту и мудрость, которые остаются с нами на всю жизнь.
+                        Тёплая благодарность за школьные годы, уроки русского языка и литературы, доброту и мудрость, которые остаются с нами на всю жизнь
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
@@ -184,7 +196,7 @@
             <div class="text-center max-w-2xl mx-auto mb-12">
                 <h2 class="font-serif text-3xl sm:text-4xl font-bold text-amberWarm mb-4">Как поддержать</h2>
                 <p class="text-slateSoft text-sm sm:text-base">
-                    Выберите способ перевода в зависимости от страны, в которой вы сейчас находитесь. Любая комфортная для вас сумма станет весомым вкладом.
+                    Выберите способ перевода в зависимости от страны, в которой вы сейчас находитесь. Любая комфортная для вас сумма станет весомым вкладом
                 </p>
             </div>
 
@@ -298,7 +310,7 @@
             <div class="text-center mb-10">
                 <h2 class="font-serif text-3xl sm:text-4xl font-bold text-amberWarm mb-3">Часто задаваемые вопросы</h2>
                 <p class="text-slateSoft text-sm sm:text-base max-w-xl mx-auto">
-                    Ответы на главные вопросы о формате инициативы, удобных способах перевода и банковской безопасности.
+                    Ответы на главные вопросы о формате инициативы, удобных способах перевода и банковской безопасности
                 </p>
             </div>
 
@@ -486,7 +498,7 @@
                         <span class="font-serif font-bold text-xl">Спасибо, Екатерина Васильевна</span>
                     </div>
                     <p class="text-sm text-slate-400 max-w-md">
-                        Частная некоммерческая инициатива выпускников в благодарность Конюховой Екатерине Васильевне.
+                        Частная некоммерческая инициатива выпускников в благодарность Конюховой Екатерине Васильевне
                     </p>
                 </div>
                 <a href="https://t.me/philkadyrov" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-slate-800 hover:bg-slate-700 text-white text-sm font-medium px-5 py-3 rounded-2xl border border-slate-700 transition-colors">
@@ -496,9 +508,9 @@
             </div>
             <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400 leading-relaxed">
                 <p class="max-w-2xl">
-                    Дисклеймер: данная страница не является публичной офертой, благотворительным фондом или коммерческим сервисом. Все переводы осуществляются на добровольной основе в порядке безвозмездного дарения между физическими лицами (п. 18.1 ст. 217 НК РФ).
+                    Дисклеймер: данная страница не является публичной офертой, благотворительным фондом или коммерческим сервисом. Все переводы осуществляются на добровольной основе в порядке безвозмездного дарения между физическими лицами (п. 18.1 ст. 217 НК РФ)
                 </p>
-                <p class="shrink-0 text-slate-500">Создано выпускниками с любовью ❤️</p>
+                <p class="shrink-0 text-slate-500">Создано выпускниками с любовью <span class="inline-block animate-heartbeat">❤️</span></p>
             </div>
         </div>
     </footer>
