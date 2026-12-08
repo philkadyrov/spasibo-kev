@@ -62,6 +62,18 @@
         .animate-heartbeat {
             animation: heartbeat 1.6s ease-in-out infinite;
         }
+        @keyframes text-shimmer {
+            0% { background-position: 200% center; }
+            100% { background-position: -200% center; }
+        }
+        .animate-text-shimmer {
+            background: linear-gradient(90deg, #64748b 0%, #94a3b8 35%, #fbbf24 50%, #94a3b8 65%, #64748b 100%);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: text-shimmer 5s linear infinite;
+        }
     </style>
 </head>
 <body class="bg-cream text-ink font-sans antialiased selection:bg-amberLight selection:text-amberWarm">
@@ -510,7 +522,7 @@
                 <p class="max-w-2xl">
                     Дисклеймер: данная страница не является публичной офертой, благотворительным фондом или коммерческим сервисом. Все переводы осуществляются на добровольной основе в порядке безвозмездного дарения между физическими лицами (п. 18.1 ст. 217 НК РФ)
                 </p>
-                <p class="shrink-0 text-slate-500">Создано выпускниками с любовью <span class="inline-block animate-heartbeat">❤️</span></p>
+                <p class="shrink-0"><span class="animate-text-shimmer">Создано выпускниками с любовью</span> <span class="inline-block animate-heartbeat">❤️</span></p>
             </div>
         </div>
     </footer>
