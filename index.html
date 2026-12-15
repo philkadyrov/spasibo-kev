@@ -135,24 +135,9 @@
                 <div class="lg:col-span-5 flex justify-center">
                     <div class="relative w-full max-w-sm">
                         <div class="absolute inset-0 bg-amber-200/40 rounded-3xl transform rotate-3 scale-105"></div>
-                        <label for="photo-upload" class="relative block bg-white p-3.5 rounded-3xl shadow-xl border border-stone-100 cursor-pointer group overflow-hidden" title="Нажмите, чтобы примерить фото учителя">
-                            <div class="relative aspect-[4/5] rounded-2xl bg-sand overflow-hidden flex flex-col items-center justify-center text-center p-6 border-2 border-dashed border-amber-300/80 group-hover:border-amberWarm transition-colors">
-                                <input type="file" id="photo-upload" accept="image/*" class="hidden">
-                                
+                        <div class="relative block bg-white p-3.5 rounded-3xl shadow-xl border border-stone-100 overflow-hidden">
+                            <div class="relative aspect-[4/5] rounded-2xl bg-sand overflow-hidden">
                                 <img id="teacher-photo-img" src="teacher.jpg" alt="Екатерина Васильевна" class="absolute inset-0 w-full h-full object-cover">
-                                
-                                <div id="photo-placeholder" class="hidden flex-col items-center">
-                                    <div class="w-16 h-16 rounded-2xl bg-amberLight text-amberWarm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                                        <i class="ph ph-camera-plus text-3xl"></i>
-                                    </div>
-                                    <p class="font-serif text-xl font-bold text-ink mb-1">Портрет Екатерины Васильевны</p>
-                                    <p class="text-xs text-slateSoft max-w-[220px] leading-relaxed mb-3">
-                                        Нажмите на эту рамку, чтобы загрузить тестовое фото с устройства и увидеть, как оно смотрится на сайте
-                                    </p>
-                                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-amberWarm bg-amberLight/70 px-3 py-1.5 rounded-xl">
-                                        <i class="ph ph-upload-simple"></i> Выбрать фото для примера
-                                    </span>
-                                </div>
                             </div>
                             <div class="pt-3.5 pb-1 px-2 flex items-center justify-between">
                                 <div>
@@ -161,7 +146,7 @@
                                 </div>
                                 <i class="ph-fill ph-feather text-amberWarm text-xl"></i>
                             </div>
-                        </label>
+                        </div>
                     </div>
                 </div>
             </div>
